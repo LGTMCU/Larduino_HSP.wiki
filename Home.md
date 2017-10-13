@@ -14,6 +14,7 @@ First of all, We will outline the most difference between Larduino and standard 
 | ADC | 12bit x 8channel | 10bit x 6channel |
 | Timers | 8bits x 2 <br> 16bits x2 | 8bits x 2 <br> 16bits x1|
 | PWM channels | 9 channels | 4 channels |
+| PWM Features | Complementary Mode <br> Dead Band Insertion| - |
 | Analog Comparator | Two | One |
 | 8bit DAC | One | - |
 | Differential Amplifier | One (x8/16/32) | - |
