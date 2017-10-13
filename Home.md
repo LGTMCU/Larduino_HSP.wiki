@@ -8,7 +8,7 @@ First of all, We will outline the most difference between Larduino and standard 
 <div style="font:6px;">
 
 | Features | Larduino w/ LGT8F328P | Arduino Uno w/ATMega328p |
-|----------|--------------|--------------|
+|:----------|:--------------|:--------------|
 | System Clock | up to 32MHz | up to 16MHz |
 | Clock source | External crystal or<br>Internal 32MHz RC | External 16MHz crystal|
 | ADC | 12bit x 8channel | 10bit x 6channel |
