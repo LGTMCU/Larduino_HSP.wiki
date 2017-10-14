@@ -1,4 +1,5 @@
-**L**arduino **HSP** is the 3'rd party hardware support pacakge for arduino compatible boards which based LGT8F 8Bit RISC core, e.g LGT8FX8P series. Larduino_HSP is designed to make LGT8FX8P based arduino boards compatible with standard arduino software packages and IDE. 
+
+**L**arduino **HSP** is the 3'rd party hardware support package for arduino compatible boards which based on LGT8F 8Bit RISC core, e.g LGT8FX8P series. Larduino_HSP is designed to make LGT8FX8P based arduino boards compatible with standard arduino software packages and IDE. 
 
 Here, we call arduino boards based on LGT8FX8P - "Larduino". Larduino boards implemented with LGT8FX8P/QFP32 are mostly compatible with Arduino Uno w/ ATMega328P. In most cases, LGT8FX8P can do everything as ATMega328p. But LGT8FX8P has many enhanced features which not included in ATMega328p and standard arduino implementation. So this is why Larduino_HSP comes.
 
